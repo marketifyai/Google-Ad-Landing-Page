@@ -1,0 +1,15 @@
+{
+  "name": "marketify-ai-google-ads-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dedicated Google Ads Agency in Delhi landing page and serverless lead capture API for Marketify AI.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.0"
+  }
+}
